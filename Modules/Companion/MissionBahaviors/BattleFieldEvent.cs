@@ -1,0 +1,29 @@
+﻿using System;
+
+namespace YiGu.ThreeKingdoms.Modules.Companion.MissionBahaviors
+{
+	// Token: 0x02000253 RID: 595
+	internal enum BattleFieldEvent
+	{
+		// Token: 0x04000904 RID: 2308
+		DEFEAT_ENEMY,
+		// Token: 0x04000905 RID: 2309
+		KILL_ENEMY,
+		// Token: 0x04000906 RID: 2310
+		DEFEATED_BY_ENEMY,
+		// Token: 0x04000907 RID: 2311
+		KILLED_BY_ENEMY,
+		// Token: 0x04000908 RID: 2312
+		FOOD_SHORTAGE,
+		// Token: 0x04000909 RID: 2313
+		GENERAL_DEFEAT_KILL_ENEMY,
+		// Token: 0x0400090A RID: 2314
+		GENERAL_DEFEATED,
+		// Token: 0x0400090B RID: 2315
+		GENERAL_KILLED,
+		// Token: 0x0400090C RID: 2316
+		PARTY_BEGIN_RETREAT,
+		// Token: 0x0400090D RID: 2317
+		ENEMY_PARTY_BEGIN_RETREAT
+	}
+}
